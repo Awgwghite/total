@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Totalplay ofrece internet de alta velocidad con fibra óptica en Puebla y México. Planes desde 100 Megas con TV y teléfono ilimitado.">
+    <meta name="keywords" content="internet Puebla, fibra óptica Totalplay, planes internet México, alta velocidad, TV HD">
+    <title>Totalplay | Internet de Alta Velocidad</title>
+    <link rel="icon" href="https://example.com/favicon.ico" type="image/x-icon">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <!-- GSAP -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+
+    <!-- tsParticles (versión estable, optimizada para mobile) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tsparticles/3.9.1/tsparticles.bundle.min.js" defer></script>
+
+    <style>
+        body { overflow-x: hidden; } /* Evita scroll horizontal en mobile */
+        #particles-js { pointer-events: none; } /* No interfiere con clicks */
+    </style>
+</head>
+<body class="bg-light">
+
+<!-- NAVBAR (cierra al click en mobile) -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+    <div class="container-fluid">
+        <a class="navbar-brand fw-bold text-danger" href="#">Totalplay</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#planes" data-bs-dismiss="collapse" data-bs-target="#menu">Planes</a></li>
+                <li class="nav-item"><a class="nav-link" href="#beneficios" data-bs-dismiss="collapse" data-bs-target="#menu">Beneficios</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contacto" data-bs-dismiss="collapse" data-bs-target="#menu">Contacto</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO (full width en mobile) -->
+<section class="text-center py-5 position-relative overflow-hidden" style="margin-top: 70px; min-height: 70vh;" data-aos="fade-up">
+    <div id="particles-js" class="position-absolute top-0 start-0 w-100 h-100" style="z-index: 0;"></div>
+    <div class="container position-relative" style="z-index: 1;">
+        <h1 class="fw-bold display-4 display-md-3">Internet Totalplay en Puebla</h1>
+        <p class="lead fs-4 fs-md-3">Rápido, estable y con fibra óptica desde tu colonia</p>
+        <a href="https://wa.me/5210000000000?text=Hola%2C%20quiero%20contratar%20internet%20Totalplay" 
+           class="btn btn-success btn-lg mt-3">
+            <i class="fab fa-whatsapp me-2"></i> Contratar por WhatsApp
+        </a>
+    </div>
+</section>
+
+<!-- PLANES (se apilan en mobile) -->
+<section id="planes" class="container py-5" data-aos="fade-up">
+    <h2 class="text-center mb-5">Nuestros Planes</h2>
+    <div class="row g-4 justify-content-center">
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card shadow h-100 text-center" data-aos="zoom-in" data-aos-delay="100">
+                <div class="card-body">
+                    <h5>100 Megas</h5>
+                    <h3 class="text-danger">$499 / mes</h3>
+                    <ul class="list-unstyled mt-3">
+                        <li><i class="fa fa-check text-success me-2"></i> Fibra Óptica</li>
+                        <li><i class="fa fa-check text-success me-2"></i> TV HD</li>
+                        <li><i class="fa fa-check text-success me-2"></i> Teléfono ilimitado</li>
+                    </ul>
+                    <a href="https://wa.me/5210000000000" class="btn btn-danger mt-3">Contratar</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card shadow h-100 text-center" data-aos="zoom-in" data-aos-delay="200">
+                <div class="card-body">
+                    <h5>300 Megas</h5>
+                    <h3 class="text-danger">$699 / mes</h3>
+                    <ul class="list-unstyled mt-3">
+                        <li><i class="fa fa-check text-success me-2"></i> Ultra Rápida</li>
+                        <li><i class="fa fa-check text-success me-2"></i> TV HD</li>
+                        <li><i class="fa fa-check text-success me-2"></i> Teléfono ilimitado</li>
+                    </ul>
+                    <a href="https://wa.me/5210000000000" class="btn btn-danger mt-3">Contratar</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card shadow h-100 text-center" data-aos="zoom-in" data-aos-delay="300">
+                <div class="card-body">
+                    <h5>500 Megas</h5>
+                    <h3 class="text-danger">$899 / mes</h3>
+                    <ul class="list-unstyled mt-3">
+                        <li><i class="fa fa-check text-success me-2"></i> Máximo Rendimiento</li>
+                        <li><i class="fa fa-check text-success me-2"></i> Streaming 4K</li>
+                        <li><i class="fa fa-check text-success me-2"></i> Teléfono ilimitado</li>
+                    </ul>
+                    <a href="https://wa.me/5210000000000" class="btn btn-danger mt-3">Contratar</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- BENEFICIOS -->
+<section id="beneficios" class="bg-white py-5" data-aos="fade-up">
+    <div class="container">
+        <h2 class="text-center mb-5">¿Por qué Totalplay?</h2>
+        <div class="row text-center">
+            <div class="col-12 col-md-4 mb-4" data-aos="flip-left">
+                <i class="fa fa-wifi fa-4x text-danger mb-3 benefit-icon"></i>
+                <p class="fs-5">Internet estable 24/7</p>
+            </div>
+            <div class="col-12 col-md-4 mb-4" data-aos="flip-up" data-aos-delay="100">
+                <i class="fa fa-tv fa-4x text-danger mb-3 benefit-icon"></i>
+                <p class="fs-5">Entretenimiento ilimitado</p>
+            </div>
+            <div class="col-12 col-md-4 mb-4" data-aos="flip-right" data-aos-delay="200">
+                <i class="fa fa-headset fa-4x text-danger mb-3 benefit-icon"></i>
+                <p class="fs-5">Soporte técnico siempre</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" class="container py-5" data-aos="fade-up">
+    <h2 class="text-center mb-4">Déjanos tus datos</h2>
+    <form action="https://formspree.io/f/tu-id-formspree" method="POST" class="col-12 col-md-8 col-lg-6 mx-auto">
+        <div class="mb-3">
+            <input type="text" class="form-control form-control-lg" name="nombre" placeholder="Nombre" required>
+        </div>
+        <div class="mb-3">
+            <input type="tel" class="form-control form-control-lg" name="telefono" placeholder="Teléfono (10 dígitos)" required pattern="[0-9]{10}">
+        </div>
+        <button type="submit" class="btn btn-success btn-lg w-100">Quiero que me llamen</button>
+    </form>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center py-4">
+    <p>© 2026 Totalplay Puebla | <a href="https://facebook.com/totalplay" class="text-white">Facebook</a></p>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+    AOS.init({ duration: 800, once: true });
+</script>
+
+<!-- tsParticles optimizado para mobile -->
+<script>
+    if (typeof tsParticles !== 'undefined') {
+        tsParticles.load("particles-js", {
+            particles: {
+                number: { value: 25 },          // menos partículas = mejor perf en mobile
+                color: { value: "#dc3545" },
+                shape: { type: "circle" },
+                opacity: { value: 0.4 },
+                size: { value: 3 },
+                move: { enable: true, speed: 1, direction: "none", random: true, outModes: "out" }
+            },
+            interactivity: {
+                events: {
+                    onhover: { enable: true, mode: "repulse" },
+                    resize: true                    // se ajusta al resize (importante en mobile)
+                }
+            },
+            detectRetina: true,
+            pauseOnBlur: true,                      // pausa cuando minimizas → ahorra batería
+            pauseOnOutsideViewport: true
+        }).catch(err => console.log("Partículas opcionales fallaron, pero todo OK", err));
+    }
+</script>
+
+<!-- GSAP (hover effects) -->
+<script>
+    gsap.from("h1", { y: 50, opacity: 0, duration: 1.2 });
+    gsap.from(".btn-lg", { y: 30, opacity: 0, duration: 1, delay: 0.6 });
+
+    document.querySelectorAll('.card').forEach(card => {
+        card.addEventListener('mouseenter', () => gsap.to(card, { scale: 1.04, duration: 0.3 }));
+        card.addEventListener('mouseleave', () => gsap.to(card, { scale: 1, duration: 0.3 }));
+    });
+
+    document.querySelectorAll('.benefit-icon').forEach(icon => {
+        icon.addEventListener('mouseenter', () => gsap.to(icon, { rotation: 360, duration: 0.8 }));
+        icon.addEventListener('mouseleave', () => gsap.to(icon, { rotation: 0, duration: 0.8 }));
+    });
+</script>
+
+</body>
+</html>
